@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بازرگانی برتر — Guangzhou Bartar Trading Co.</title>
+  <meta name="description" content="صادرات تجهیزات عکاسی و کالای دیجیتال از گوانگژو به ایران، امارات و خاورمیانه">
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/kalameh-font@v4.2.0/dist/font-face.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0B1120; --navy2: #111827; --navy3: #1a2640;
+      --gold: #C9A84C; --gold2: #e8c97a; --gold-dim: rgba(201,168,76,0.12);
+      --white: #F5F0E8; --muted: rgba(245,240,232,0.5);
+      --border: rgba(201,168,76,0.2); --border2: rgba(201,168,76,0.35);
+    }
+    body { font-family: 'Kalameh','Vazirmatn',sans-serif; direction: rtl; background: var(--navy); color: var(--white); margin: 0; }
+
+    .hdr { display: flex; align-items: center; justify-content: space-between; padding: 14px 48px; border-bottom: 1px solid var(--border); background: rgba(11,17,32,0.97); position: sticky; top: 0; z-index: 100; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand-name { font-size: 15px; font-weight: 700; color: var(--white); line-height: 1.2; }
+    .brand-en { font-size: 10px; color: var(--gold); letter-spacing: 2px; font-family: Georgia,serif; }
+    .nav-links { display: flex; gap: 32px; }
+    .nav-links a { font-size: 13px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta { padding: 8px 22px; border-radius: 6px; background: transparent; border: 1px solid var(--gold); color: var(--gold); font-family:'Kalameh',sans-serif; font-size: 13px; cursor: pointer; transition: all .2s; text-decoration: none; }
+    .nav-cta:hover { background: var(--gold); color: var(--navy); font-weight: 700; }
+
+    .hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; position: relative; overflow: hidden; }
+    .hero-grid-bg { position: absolute; inset: 0; opacity: 0.03; background-image: linear-gradient(var(--gold) 1px,transparent 1px),linear-gradient(90deg,var(--gold) 1px,transparent 1px); background-size: 44px 44px; }
+    .hero-left { padding: 72px 40px 72px 48px; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 2; }
+    .hero-tag { display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px; border-radius: 20px; border: 1px solid var(--border); background: var(--gold-dim); font-size: 12px; color: var(--gold); margin-bottom: 24px; }
+    .hero-left h1 { font-size: 38px; font-weight: 700; line-height: 1.55; color: var(--white); margin-bottom: 16px; }
+    .hero-left h1 em { color: var(--gold); font-style: normal; }
+    .hero-left p { font-size: 14px; color: var(--muted); line-height: 2; margin-bottom: 36px; max-width: 420px; }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-gold { padding: 13px 28px; border-radius: 8px; background: var(--gold); color: var(--navy); font-family:'Kalameh',sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; border: none; transition: opacity .2s, transform .15s; text-decoration: none; display: inline-block; }
+    .btn-gold:hover { opacity: 0.88; transform: translateY(-1px); }
+    .btn-ghost { padding: 13px 28px; border-radius: 8px; background: transparent; border: 1px solid rgba(245,240,232,0.2); color: var(--white); font-family:'Kalameh',sans-serif; font-size: 14px; cursor: pointer; transition: all .2s; }
+    .btn-ghost:hover { border-color: var(--gold); background: var(--gold-dim); }
+    .hero-right { display: flex; align-items: center; justify-content: center; padding: 48px 48px 48px 20px; position: relative; z-index: 2; }
+    .hero-card { background: var(--navy2); border: 1px solid var(--border); border-radius: 20px; padding: 32px 28px; width: 100%; max-width: 320px; }
+    .hero-card-top { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    .hero-card-info h3 { font-size: 14px; font-weight: 700; color: var(--white); margin-bottom: 3px; }
+    .hero-card-info p { font-size: 11px; color: var(--gold); letter-spacing: 0.5px; font-family: Georgia,serif; }
+    .hero-card-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 6px; background: var(--gold-dim); border: 1px solid var(--border); font-size: 11px; color: var(--gold); margin-bottom: 18px; }
+    .hero-stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+    .hero-stat { background: var(--navy3); border-radius: 10px; padding: 14px 12px; text-align: center; }
+    .hero-stat-n { font-size: 22px; font-weight: 700; color: var(--gold); }
+    .hero-stat-l { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .hero-card-markets { display: flex; gap: 8px; flex-wrap: wrap; }
+    .market-chip { padding: 5px 12px; border-radius: 20px; border: 1px solid var(--border); background: var(--navy3); font-size: 12px; color: var(--muted); }
+
+    .stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; background: var(--border); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .stat { background: var(--navy2); padding: 28px 16px; text-align: center; transition: background .2s; }
+    .stat:hover { background: var(--navy3); }
+    .stat-n { font-size: 28px; font-weight: 700; color: var(--gold); margin-bottom: 5px; }
+    .stat-l { font-size: 12px; color: var(--muted); }
+
+    .divider { display: flex; align-items: center; gap: 16px; padding: 0 48px; margin: 8px 0; }
+    .div-line { flex: 1; height: 1px; background: var(--border); }
+    .div-text { font-size: 10px; color: var(--muted); letter-spacing: 2px; white-space: nowrap; font-family: Georgia,serif; }
+
+    .sec-hdr { padding: 52px 48px 0; text-align: center; }
+    .sec-tag { display: inline-block; padding: 4px 16px; border-radius: 20px; border: 1px solid var(--border); background: var(--gold-dim); font-size: 10px; color: var(--gold); letter-spacing: 1.5px; margin-bottom: 12px; font-family: Georgia,serif; }
+    .sec-title { font-size: 24px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .sec-sub { font-size: 13px; color: var(--muted); }
+
+    .services { padding: 28px 48px 52px; }
+    .svc-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 16px; margin-top: 28px; }
+    .svc-card { background: var(--navy2); border: 1px solid var(--border); border-radius: 14px; padding: 24px 20px; transition: all .25s; }
+    .svc-card:hover { border-color: var(--gold); transform: translateY(-4px); background: var(--navy3); }
+    .svc-icon { width: 46px; height: 46px; border-radius: 10px; background: var(--gold-dim); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 20px; color: var(--gold); margin-bottom: 14px; }
+    .svc-card h3 { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .svc-card p { font-size: 13px; color: var(--muted); line-height: 1.8; }
+
+    .gallery { padding: 0 48px 52px; }
+    .gallery-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; margin-top: 28px; height: 260px; }
+    .gal-item { border-radius: 14px; border: 1px solid var(--border); background: var(--navy2); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; position: relative; overflow: hidden; transition: border-color .2s; }
+    .gal-item:hover { border-color: var(--gold2); }
+    .gal-icon { font-size: 28px; color: var(--gold); opacity: 0.3; }
+    .gal-label { font-size: 12px; color: var(--muted); }
+    .gal-tag { position: absolute; bottom: 12px; right: 12px; padding: 4px 12px; background: var(--gold-dim); border: 1px solid var(--border); border-radius: 4px; font-size: 11px; color: var(--gold); }
+
+    .markets { padding: 0 48px 52px; }
+    .mkt-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(160px,1fr)); gap: 14px; margin-top: 28px; }
+    .mkt-card { background: var(--navy2); border: 1px solid var(--border); border-radius: 14px; padding: 24px 16px; text-align: center; transition: all .2s; }
+    .mkt-card:hover { border-color: var(--gold); background: var(--navy3); }
+    .mkt-flag { font-size: 32px; margin-bottom: 10px; }
+    .mkt-name { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+    .mkt-desc { font-size: 12px; color: var(--muted); }
+
+    .contact { margin: 0 48px 52px; background: var(--navy2); border: 1px solid var(--border); border-radius: 18px; padding: 36px; }
+    .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .contact-left h3 { font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 10px; }
+    .contact-left p { font-size: 13px; color: var(--muted); line-height: 2; margin-bottom: 20px; }
+    .contact-items { display: flex; flex-direction: column; gap: 10px; }
+    .ci { display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: var(--navy); border: 1px solid var(--border); border-radius: 10px; transition: border-color .2s; text-decoration: none; }
+    .ci:hover { border-color: var(--border2); }
+    .ci-icon { font-size: 18px; color: var(--gold); flex-shrink: 0; }
+    .ci-label { font-size: 10px; color: var(--muted); margin-bottom: 2px; }
+    .ci-val { font-size: 13px; font-weight: 500; color: var(--white); }
+
+    .footer { padding: 24px 48px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
+    .footer-brand { font-size: 13px; color: var(--gold); font-weight: 700; font-family: Georgia,serif; letter-spacing: 1px; display: flex; align-items: center; gap: 10px; }
+    .footer-copy { font-size: 11px; color: var(--muted); }
+    .footer-cn { font-size: 11px; color: var(--muted); }
+
+    @media (max-width: 768px) {
+      .hdr { padding: 12px 20px; }
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; }
+      .hero-right { display: none; }
+      .hero-left { padding: 48px 20px; }
+      .hero-left h1 { font-size: 28px; }
+      .stats { grid-template-columns: repeat(2,1fr); }
+      .services, .gallery, .markets { padding-left: 20px; padding-right: 20px; }
+      .contact { margin: 0 20px 40px; }
+      .contact-inner { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr; height: auto; gap: 10px; }
+      .gal-item { height: 120px; }
+      .footer { padding: 20px; flex-direction: column; text-align: center; }
+      .sec-hdr { padding: 36px 20px 0; }
+      .divider { padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hdr">
+    <div class="brand">
+      <svg width="42" height="46" viewBox="0 0 130 145" xmlns="http://www.w3.org/2000/svg" aria-label="لوگو بازرگانی برتر">
+        <polygon points="65,4 124,63 65,122 6,63" fill="#111827" stroke="#C9A84C" stroke-width="1.5"/>
+        <polygon points="65,4 6,63 65,63" fill="#C9A84C" opacity="0.1"/>
+        <text x="26" y="82" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#C9A84C" letter-spacing="-3">B</text>
+        <text x="66" y="82" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#e8c97a">T</text>
+        <text x="65" y="135" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#C9A84C" text-anchor="middle" letter-spacing="3">BARTAR</text>
+      </svg>
+      <div>
+        <div class="brand-name">بازرگانی برتر</div>
+        <div class="brand-en">BARTAR TRADING CO.</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#services">خدمات</a>
+      <a href="#gallery">محصولات</a>
+      <a href="#markets">بازارها</a>
+      <a href="#contact">تماس</a>
+    </nav>
+    <a href="#contact" class="nav-cta">تماس با ما</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-left">
+      <div class="hero-tag"><i class="ti ti-map-pin"></i> گوانگژو، چین — صادرات به خاورمیانه</div>
+      <h1>تجهیزات دیجیتال<br>از <em>چین</em> به دنیا</h1>
+      <p>تأمین و صادرات حرفه‌ای تجهیزات عکاسی و کالای دیجیتال با بیش از ۱۵ سال تجربه تجاری بین‌المللی</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-gold">مشاوره رایگان</a>
+        <button class="btn-ghost" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">مشاهده خدمات</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card">
+        <div class="hero-card-top">
+          <svg width="52" height="56" viewBox="0 0 130 145" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <polygon points="65,4 124,63 65,122 6,63" fill="#1a2640" stroke="#C9A84C" stroke-width="2"/>
+            <polygon points="65,4 6,63 65,63" fill="#C9A84C" opacity="0.1"/>
+            <text x="26" y="82" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#C9A84C" letter-spacing="-3">B</text>
+            <text x="66" y="82" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#e8c97a">T</text>
+          </svg>
+          <div class="hero-card-info">
+            <h3>Guangzhou Bartar Trading</h3>
+            <p>广州巴途塔贸易有限公司</p>
+          </div>
+        </div>
+        <div class="hero-card-badge"><i class="ti ti-certificate"></i> ثبت‌شده در چین — ۲۰۲۳</div>
+        <div class="hero-stat-row">
+          <div class="hero-stat"><div class="hero-stat-n">+۱۵</div><div class="hero-stat-l">سال تجربه</div></div>
+          <div class="hero-stat"><div class="hero-stat-n">۳+</div><div class="hero-stat-l">بازار فعال</div></div>
+        </div>
+        <div class="hero-card-markets">
+          <div class="market-chip">🇮🇷 ایران</div>
+          <div class="market-chip">🇦🇪 امارات</div>
+          <div class="market-chip">🇨🇳 چین</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-n">+۱۵</div><div class="stat-l">سال تجربه</div></div>
+    <div class="stat"><div class="stat-n">۳+</div><div class="stat-l">بازار فعال</div></div>
+    <div class="stat"><div class="stat-n">B2B</div><div class="stat-l">تخصص تجاری</div></div>
+    <div class="stat"><div class="stat-n">۲۰۲۳</div><div class="stat-l">تأسیس در گوانگژو</div></div>
+  </div>
+
+  <div class="sec-hdr" id="services">
+    <div class="sec-tag">SERVICES — خدمات</div>
+    <div class="sec-title">چه کاری برای شما انجام می‌دهیم</div>
+    <div class="sec-sub">تأمین، صادرات و مشاوره تجاری از قلب بازار چین</div>
+  </div>
+  <div class="services">
+    <div class="svc-grid">
+      <div class="svc-card"><div class="svc-icon"><i class="ti ti-camera"></i></div><h3>تجهیزات عکاسی</h3><p>دوربین حرفه‌ای، لنز، تجهیزات استودیو و لوازم جانبی</p></div>
+      <div class="svc-card"><div class="svc-icon"><i class="ti ti-device-mobile"></i></div><h3>کالای دیجیتال</h3><p>موبایل، تبلت، لپ‌تاپ و محصولات الکترونیک</p></div>
+      <div class="svc-card"><div class="svc-icon"><i class="ti ti-truck-delivery"></i></div><h3>تأمین مستقیم</h3><p>ارتباط مستقیم با کارخانه‌های چینی بدون واسطه</p></div>
+      <div class="svc-card"><div class="svc-icon"><i class="ti ti-briefcase"></i></div><h3>مشاوره B2B</h3><p>راهنمایی برای ورود به بازار چین و خرید تجاری</p></div>
+    </div>
+  </div>
+
+  <div class="divider"><div class="div-line"></div><div class="div-text">GALLERY — گالری محصولات</div><div class="div-line"></div></div>
+  <div class="gallery" id="gallery">
+    <div class="gallery-grid">
+      <div class="gal-item"><i class="ti ti-camera gal-icon"></i><div class="gal-label">عکس اصلی محصول</div><div class="gal-tag">تصویر شاخص</div></div>
+      <div class="gal-item"><i class="ti ti-photo gal-icon"></i><div class="gal-label">گالری ۱</div><div class="gal-tag">محصول</div></div>
+      <div class="gal-item"><i class="ti ti-photo gal-icon"></i><div class="gal-label">گالری ۲</div><div class="gal-tag">محصول</div></div>
+    </div>
+  </div>
+
+  <div class="sec-hdr" id="markets">
+    <div class="sec-tag">MARKETS — بازارها</div>
+    <div class="sec-title">حضور فعال در خاورمیانه</div>
+    <div class="sec-sub">شریک تجاری مطمئن از گوانگژو تا تهران و دبی</div>
+  </div>
+  <div class="markets">
+    <div class="mkt-grid">
+      <div class="mkt-card"><div class="mkt-flag">🇮🇷</div><div class="mkt-name">ایران</div><div class="mkt-desc">بازار اصلی</div></div>
+      <div class="mkt-card"><div class="mkt-flag">🇦🇪</div><div class="mkt-name">امارات</div><div class="mkt-desc">هاب منطقه‌ای</div></div>
+      <div class="mkt-card"><div class="mkt-flag">🌍</div><div class="mkt-name">خاورمیانه</div><div class="mkt-desc">گسترش منطقه‌ای</div></div>
+      <div class="mkt-card"><div class="mkt-flag">🇨🇳</div><div class="mkt-name">گوانگژو</div><div class="mkt-desc">مرکز تأمین</div></div>
+    </div>
+  </div>
+
+  <div class="divider"><div class="div-line"></div><div class="div-text">CONTACT — تماس</div><div class="div-line"></div></div>
+  <div class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <h3>با ما در تماس باشید</h3>
+        <p>برای استعلام قیمت، مشاوره تجاری یا همکاری بلندمدت، منتظر پیام شما هستیم.</p>
+        <a href="mailto:bartarbiz@gmail.com" class="btn-gold" style="font-size:13px;padding:11px 24px;">ارسال ایمیل</a>
+      </div>
+      <div class="contact-items">
+        <a href="tel:+8619700180080" class="ci"><i class="ti ti-phone ci-icon"></i><div><div class="ci-label">تلفن چین</div><div class="ci-val" dir="ltr">+86 197 0018 0080</div></div></a>
+        <a href="tel:+989121975171" class="ci"><i class="ti ti-phone ci-icon"></i><div><div class="ci-label">تلفن ایران</div><div class="ci-val" dir="ltr">+98 912 197 5171</div></div></a>
+        <a href="mailto:bartarbiz@gmail.com" class="ci"><i class="ti ti-mail ci-icon"></i><div><div class="ci-label">ایمیل</div><div class="ci-val" dir="ltr">bartarbiz@gmail.com</div></div></a>
+        <div class="ci"><i class="ti ti-building ci-icon"></i><div><div class="ci-label">دفتر گوانگژو</div><div class="ci-val">هایژو، خیابان هونگده، New Century</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <svg width="20" height="22" viewBox="0 0 130 145" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <polygon points="65,4 124,63 65,122 6,63" fill="#1a2640" stroke="#C9A84C" stroke-width="2"/>
+        <text x="22" y="82" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#C9A84C" letter-spacing="-3">BT</text>
+      </svg>
+      BARTAR TRADING
+    </div>
+    <div class="footer-copy">بازرگانی برتر — گوانگژو، چین © 2025</div>
+    <div class="footer-cn">广州巴途塔贸易有限公司</div>
+  </footer>
+
+</body>
+</html>
